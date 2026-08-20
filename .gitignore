@@ -1,0 +1,10 @@
+*.log
+*.tmp
+bin/
+build/
+*.log
+*.tmp
+bin/
+build/
+__pycache__/
+.env
