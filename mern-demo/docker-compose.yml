@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./server
+    ports:
+      - "5000:5000"
+    environment:
+      - MONGODB_URI=mongodb+srv://new_user123:tranhuyloc040905@cluster0.rttbjzh.mongodb.net/cloud_lab?retryWrites=true&w=majority
+
+  frontend:
+    build: ./client
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
